@@ -10,7 +10,7 @@
   "principal_class": null,
   "principal_ref": null,
   "stages": [],
-  "source_sha256": "21b08466de3342c34840b9216207876c217197ff765c402134cb5e931944c0d0",
+  "source_sha256": "f6107c00cf18595eae40abd3fd10842c154c3c5047cdeae469bb5b12207245c6",
   "owned_files": [
     "src/modules/execution-policy/module.yaml",
     "src/modules/execution-policy/execution_policy.c",
