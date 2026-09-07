@@ -2,18 +2,36 @@
   "schema_version": 1,
   "module": "execution-policy",
   "classification": "required",
-  "execution": "core",
+  "execution": "process",
+  "runtime": "go",
   "placements": [
-    "server",
-    "kb"
+    "server"
   ],
-  "principal_class": null,
-  "principal_ref": null,
-  "stages": [],
-  "source_sha256": "21b08466de3342c34840b9216207876c217197ff765c402134cb5e931944c0d0",
+  "principal_class": 1,
+  "principal_ref": 17,
+  "stages": [
+    {
+      "id": 1,
+      "name": "tool-policy-decision",
+      "event_kind": 8449,
+      "durability": "ledger",
+      "durability_reason": "final fail-closed authorization before tool execution",
+      "emitter": "obs_bus_emit_durable_event"
+    }
+  ],
+  "source_sha256": "e85c59cc43acd86ea0db4788472c93b9ce368f0273e51d4f197479e96c882ff8",
   "owned_files": [
     "src/modules/execution-policy/module.yaml",
-    "src/modules/execution-policy/execution_policy.c",
-    "docs/modules/execution-policy.md"
+    "src/modules/execution-policy/include/aimee/execution-policy/module_api.h",
+    "docs/modules/execution-policy.md",
+    "server-go/modules/execution-policy/execution_policy.go",
+    "server-go/modules/execution-policy/execution_policy_test.go"
+  ],
+  "repository_files": [
+    "src/modules/execution-policy/module.yaml",
+    "src/modules/execution-policy/include/aimee/execution-policy/module_api.h",
+    "docs/modules/execution-policy.md",
+    "server-go/modules/execution-policy/execution_policy.go",
+    "server-go/modules/execution-policy/execution_policy_test.go"
   ]
 }

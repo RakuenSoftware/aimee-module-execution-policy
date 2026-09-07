@@ -1,0 +1,9 @@
+version=1
+principal_class=1
+principal_ref=17
+uid=self
+executable=@CMAKE_INSTALL_FULL_BINDIR@/aimee-module-execution-policy
+publish=
+subscribe=
+request=
+serve=8449

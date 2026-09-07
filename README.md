@@ -2,10 +2,16 @@
 
 This is the independent `execution-policy` source-ownership repository.
 
-This component executes inside the trusted C core. It
-does not receive a bus principal, a process shim, or a grant. The repository is
-the independently versioned source owner consumed by the server/KB core build.
+It builds `aimee-module-execution-policy` as a separate Go process for the
+server bus. The exported repository includes the
+exact canonical Go bus client/runtime snapshot and its repository-owned handler;
+the retained C adapter is a wire-parity fixture, not the production executable.
 
+The daemon admits the process only when its installed absolute executable path,
+UID, principal class, principal reference, and event-kind grants match the
+installed `.grant` file. Copy that generated grant into each declared daemon
+policy directory under `modules.d`.
 
-The descriptor-owned production sources, headers, tests, and documentation are
-preserved at their canonical paths so their migration history remains auditable.
+The descriptor-owned production sources, tests, contracts,
+and documentation are preserved at their canonical paths so their migration
+history remains auditable.
